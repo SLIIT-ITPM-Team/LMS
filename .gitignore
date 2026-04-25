@@ -1,6 +1,4 @@
 # Environment variables
-.env
-.env.*
 !.env.example
 
 # Node
@@ -32,8 +30,8 @@ coverage/
 Thumbs.db
 
 # Editor
-.vscode/
 .idea/
 
 # Misc
 *.local
+config.bat
