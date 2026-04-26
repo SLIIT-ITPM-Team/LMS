@@ -1,6 +1,4 @@
 # Environment variables
-.env
-.env.*
 !.env.example
 
 # Node
@@ -32,8 +30,15 @@ coverage/
 Thumbs.db
 
 # Editor
-.vscode/
 .idea/
 
 # Misc
 *.local
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+config.bat
